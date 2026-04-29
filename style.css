@@ -1,0 +1,343 @@
+
+          /*====== header-section======= */
+
+           header{
+            margin-top: 0%;
+            background-color: white;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+           }
+
+          nav{
+           display: flex;
+           justify-content: space-around;
+           align-items: center;
+           gap: 10px;
+           padding: 20px 40px;
+           width: 100%s;
+           }
+        
+           .logo{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            font-size: 20px;
+            color: rgb(15, 15, 123);
+          }
+
+          .menu{
+            display: flex;
+            gap: 60px;
+           
+           }
+
+         .menu a{
+            position: relative;
+            color:black;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+          }
+         
+          .menu a:hover{
+            color: purple;
+          }
+       
+
+           .menu a.active{
+            color: rgb(174, 9, 9);
+            }
+
+            .menu a::after{
+             content: "";
+             position: absolute;
+             width: 0%;
+             height: 2px;
+             background-color: purple;
+             left: 0%;
+             bottom: -5px;
+             transition: 0.3s;
+            }
+
+            .menu a:hover::after{
+            width: 100%;
+           }
+
+   
+              /* ===============================Body-section =================================*/
+
+        
+           h1, h2, h3{
+          color: #0f172a;
+          font-weight: 700;
+          font-style: italic;
+          line-height: 1.6;
+          }
+
+         h1{      
+            font-weight: bold;
+            font-size: 40px;
+            margin-top: 15px;
+          }
+
+            h2{
+            font-size: 24px;
+            margin-top: 10px;
+            margin-top: 15px;
+          }
+
+          p{
+             gap: 20px;
+            line-height: 1.6;
+            margin-top: 15px;
+            font-family:  Georgia, 'Times New Roman', Times, serif;
+            color: rgb(51, 11, 78);
+            padding: 10px;
+          }
+
+      
+       
+           .img-items{
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            height: 100%;
+            max-height: 400px;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20%;
+          }
+
+          body{
+            font-size: large;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: whitesmoke;
+          }
+
+           li{
+            list-style: none;
+           }
+
+
+           /* ======main-section of home page======= */
+
+
+         .container-home{
+            height: 70vh;
+            display: flex;
+            gap: 10%;
+            justify-content: center;
+            align-items: center;
+            min-height: 70vh;
+            flex-wrap: wrap;
+            position: relative;
+            overflow: hidden;
+            background: radial-gradient(circle at 20% 20%, rgba(30,64,175,0.18), transparent 40%),
+            radial-gradient(circle at bottom right, rgba(14,165,233,0.25), transparent 50%), #f8fafc;
+            background-size: 200% 200%;
+            animation: moveBG 12s ease-in-out infinite;
+            }
+           
+          @keyframes moveBG {
+          0%{
+            background-position: 0% 50%;
+          }
+          50%{
+            background-position: 100% 50%;
+          }
+          100%{
+            background-position: 0% 50%;
+          }
+         }
+
+         .container-home > *{
+           flex-shrink: 1;
+          }
+
+        
+         .profile-img{
+            width: 200px;
+            height: 300px;
+         }
+
+
+         .btn{
+            margin: 10px;
+            padding: 10px 20px;
+              background: rgb(9, 73, 222);
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+         }
+
+         .btn:hover{
+            background: rgb(238, 222, 222);
+           
+             color: rgb(30, 25, 25);
+         }
+      
+
+         /*================ about-page ===========*/
+
+           .container-1{
+             margin-top: 0%;
+             background: radial-gradient(circle at 20% 20%, rgba(30, 64, 175, 0.18), transparent 40%),
+              radial-gradient(circle at 80% 70%, rgba(11, 31, 59, 0.10), transparent 45%)
+             #F5F7FA;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 100vh;
+          }
+
+                .profile-pic{
+                 filter: grayscale(20%);
+                  opacity: 0.75;
+                  width: 300px;
+                  height: 400px;
+               }
+
+            .profile-wrapper{
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.2), transparent);
+          }
+      
+           .me{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+             margin-bottom: 10px;
+             line-height: 1.6;
+            padding: 15px;
+           color: rgb(15, 14, 13);
+          }
+       
+    
+        
+         .About{
+            font-weight: bolder;
+            font-size: 60px;
+         }
+
+         .container-1 > *{
+            flex-basis: 600px;
+         }
+
+
+         /* ================Contact-me page ======================*/
+
+        
+
+         .contact-form{
+            background: radial-gradient(circle at 20% 20%, rgba(30,64,175,0.18), transparent 40%),
+            radial-gradient(circle at bottom right, rgba(9, 140, 200, 0.25), transparent 50%), #f8fafc;
+            background-size: 200% 200%;
+            text-align: center;
+            padding: 100px;
+          }
+
+         /*======================= projects-page=========================== */
+
+
+           .container-pro{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            padding: 100px;
+            gap: 40px;
+            }
+
+           .store{
+            background-color: rgb(188, 213, 234);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px ;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20%;
+            }
+
+          .title{
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 40px;
+          }
+
+          .hotel{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(188, 213, 234);
+            border-radius: 20%;
+            gap: 20px;
+            padding: 20px;
+          }
+
+         /*======================== mobile-size=========================== */
+
+         @media (max-width: 500px){
+          
+                .container{
+                    display: flex;
+                    flex-direction: column;
+                }
+            
+               img{
+                margin-top: 15%;
+                height: 250px;
+                width: 200px;
+               }
+
+               h1{
+                font-size: 25px;
+                margin-top: 40%;
+              }
+
+              h2{
+                 font-size: 20px;
+              }
+              body{
+                background-color: rgb(221, 211, 231);
+             }
+            }
+
+            /* ===============================Ipad-size===================== */
+
+           
+         @media (min-width: 510px) and (max-width: 900px) {
+            
+            img{
+               height: 250px;
+                width: 200px;
+            }
+            h1{
+                font-size: 2rem;
+                margin-top: 20%;
+            }
+            h2{
+                 font-size: 2rem;
+            }
+            body{
+                background-color: rgb(211, 231, 229);
+            }
+         }
+          /* ==========================================Taplit-size==================================================== */
+
+         @media (min-width: 901px) and (max-width: 1200px)  {
+          
+        
+            
+            img{
+                
+               height: 300px;
+                width: 250px;
+            }
+            h1{
+                font-size: 2rem;
+                
+            }
+            h2{
+                 font-size: 2rem;
+            }
+            body{
+                background-color: rgba(161, 82, 193, 0.612);
+            }
+
+        }
+
+      
